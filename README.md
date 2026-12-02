@@ -29,6 +29,7 @@ python3 day1/main.py
 | Day | Part 1 | Part 2 | Notes |
 |----:|:------:|:------:|-------|
 | 1   | ✅     | ✅     | Frequency count: product of the three least/most common values |
+| 2   | ✅     | ✅     | Robot distance along the color road, before and after rearranging |
 
 ## License
 
