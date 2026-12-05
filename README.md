@@ -31,6 +31,7 @@ python3 day1/main.py
 | 1   | ✅     | ✅     | Frequency count: product of the three least/most common values |
 | 2   | ✅     | ✅     | Robot distance along the color road, before and after rearranging |
 | 3   | ✅     | ✅     | Count squares on a grid: axis-aligned, then including rotated ones |
+| 4   | ✅     | ✅     | Shortest repeating barcode pattern, per barcode and for the concatenated input |
 
 ## License
 
